@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>BlissBites Cafe</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #f5f7fa;
+            margin: 0;
+        }
+
+        /* MAIN HEADER */
+        .main-header {
+            text-align: center;
+            font-size: 42px;
+            font-weight: bold;
+            margin: 20px 0;
+
+            background: linear-gradient(135deg, #ff758c, #ff7eb3);
+        }
+
+        /* SECTION HEADERS */
+        .section-header {
+            background: linear-gradient(135deg, #ff758c, #ff7eb3);
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 20px;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        /* MENU GRID */
+        .container {
+            padding: 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .item {
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .title {
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        .price {
+            color: #ff758c;
+            font-weight: bold;
+        }
+
+        /* ADMIN PANEL CENTER */
+        .admin-wrapper {
+            display: flex;
+            justify-content: center;
+            margin-top: 20px;
+        }
+
+        .admin-card {
+            background: white;
+            padding: 20px;
+            width: 60%;
+            max-width: 700px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        .admin-card input {
+            width: 100%;
+            padding: 8px;
+            margin: 5px 0;
+        }
+
+        .btn-group {
+            margin-top: 10px;
+        }
+
+        .btn-group button {
+            padding: 10px 15px;
+            margin-right: 10px;
+            background: #ff758c;
+            color: white;
+            border: none;
+            border-radius: 5px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<!-- MAIN HEADER -->
+<header class="main-header">BlissBites Cafe</header>
+
+<!-- MENU ITEMS SECTION -->
+<div class="section-header">Menu Items</div>
+<div class="container" id="items"></div>
+
+<!-- ADMIN PANEL -->
+<div class="section-header">BlissBites Admin Panel</div>
+
+<div class="admin-wrapper">
+    <div class="admin-card">
+
+        <input id="id" placeholder="ID (for update)">
+        <input id="name" placeholder="Name">
+        <input id="category" placeholder="Category">
+        <input id="price" placeholder="Price">
+        <input id="rating" placeholder="Rating">
+        <input id="description" placeholder="Description">
+
+        <div class="btn-group">
+            <button onclick="addItem()">Add</button>
+            <button onclick="updateItem()">Update</button>
+        </div>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
